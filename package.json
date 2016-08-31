@@ -168,5 +168,8 @@
     "webpack-stream": "^3.1.0",
     "yargs": "^4.1.0"
   },
-  "snyk": true
+  "snyk": true,
+  "optionalDependencies": {
+    "freecodecamp": "github:BerXiu/FreeCodeCamp#ed9a1f23e798fe695443d351470cea6ddce215f1"
+  }
 }
